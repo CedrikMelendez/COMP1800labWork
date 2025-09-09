@@ -1,1 +1,2 @@
 "hello from Cedrik" 
+goodbye from Cedrik  notepad yourname.txt
